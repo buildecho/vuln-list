@@ -17,13 +17,53 @@
     },
     {
       "Source": "CVE",
+      "URI": "https://linux.oracle.com/cve/CVE-2026-56847.html",
+      "ID": "CVE-2026-56847"
+    },
+    {
+      "Source": "CVE",
       "URI": "https://linux.oracle.com/cve/CVE-2026-56848.html",
       "ID": "CVE-2026-56848"
     },
     {
       "Source": "CVE",
+      "URI": "https://linux.oracle.com/cve/CVE-2026-56850.html",
+      "ID": "CVE-2026-56850"
+    },
+    {
+      "Source": "CVE",
+      "URI": "https://linux.oracle.com/cve/CVE-2026-58039.html",
+      "ID": "CVE-2026-58039"
+    },
+    {
+      "Source": "CVE",
+      "URI": "https://linux.oracle.com/cve/CVE-2026-58040.html",
+      "ID": "CVE-2026-58040"
+    },
+    {
+      "Source": "CVE",
+      "URI": "https://linux.oracle.com/cve/CVE-2026-58041.html",
+      "ID": "CVE-2026-58041"
+    },
+    {
+      "Source": "CVE",
+      "URI": "https://linux.oracle.com/cve/CVE-2026-58042.html",
+      "ID": "CVE-2026-58042"
+    },
+    {
+      "Source": "CVE",
       "URI": "https://linux.oracle.com/cve/CVE-2026-58043.html",
       "ID": "CVE-2026-58043"
+    },
+    {
+      "Source": "CVE",
+      "URI": "https://linux.oracle.com/cve/CVE-2026-58044.html",
+      "ID": "CVE-2026-58044"
+    },
+    {
+      "Source": "CVE",
+      "URI": "https://linux.oracle.com/cve/CVE-2026-58045.html",
+      "ID": "CVE-2026-58045"
     }
   ],
   "Criteria": {
@@ -343,13 +383,53 @@
     },
     {
       "Impact": "",
+      "Href": "https://linux.oracle.com/cve/CVE-2026-56847.html",
+      "ID": "CVE-2026-56847"
+    },
+    {
+      "Impact": "",
       "Href": "https://linux.oracle.com/cve/CVE-2026-56848.html",
       "ID": "CVE-2026-56848"
     },
     {
       "Impact": "",
+      "Href": "https://linux.oracle.com/cve/CVE-2026-56850.html",
+      "ID": "CVE-2026-56850"
+    },
+    {
+      "Impact": "",
+      "Href": "https://linux.oracle.com/cve/CVE-2026-58039.html",
+      "ID": "CVE-2026-58039"
+    },
+    {
+      "Impact": "",
+      "Href": "https://linux.oracle.com/cve/CVE-2026-58040.html",
+      "ID": "CVE-2026-58040"
+    },
+    {
+      "Impact": "",
+      "Href": "https://linux.oracle.com/cve/CVE-2026-58041.html",
+      "ID": "CVE-2026-58041"
+    },
+    {
+      "Impact": "",
+      "Href": "https://linux.oracle.com/cve/CVE-2026-58042.html",
+      "ID": "CVE-2026-58042"
+    },
+    {
+      "Impact": "",
       "Href": "https://linux.oracle.com/cve/CVE-2026-58043.html",
       "ID": "CVE-2026-58043"
+    },
+    {
+      "Impact": "",
+      "Href": "https://linux.oracle.com/cve/CVE-2026-58044.html",
+      "ID": "CVE-2026-58044"
+    },
+    {
+      "Impact": "",
+      "Href": "https://linux.oracle.com/cve/CVE-2026-58045.html",
+      "ID": "CVE-2026-58045"
     }
   ],
   "Issued": {
